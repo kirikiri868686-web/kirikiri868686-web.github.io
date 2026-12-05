@@ -1,53 +1,83 @@
 {
-  "items": [
-    {
-      "id": "live_rain",
-      "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-rain.webp",
-      "title": "Rain",
-      "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-rain.mp4"
-    },
-    {
-      "id": "live_water",
-      "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-water.webp",
-      "title": "Water",
-      "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-water.mp4"
-    },
-    {
-      "id": "live_snow",
-      "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-snow.webp",
-      "title": "Snow",
-      "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-snow.mp4"
-    },
-    {
-      "id": "live_starry",
-      "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-starry.webp",
-      "title": "Starry Night",
-      "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-starry.mp4"
-    },
-    {
-      "id": "live_night",
-      "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-night.webp",
-      "title": "Night",
-      "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-night.mp4"
-    },
-    {
-      "id": "live_xmas_tree",
-      "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-xmas-tree.webp",
-      "title": "Christmas Tree",
-      "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-xmas-tree.mp4"
-    },
-    {
-      "id": "live_xmas_lights",
-      "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-xmas-lights.webp",
-      "title": "Christmas Lights",
-      "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-xmas-lights.mp4"
-    },
-    {
-      "id": "live_xmas_aurora",
-      "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-xmas-aurora.webp",
-      "title": "Aurora Cabin",
-      "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-xmas-aurora.mp4"
-    }
-  ],
-  "version": 1
+    "items": [
+        {
+            "id": "live_rain",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-rain.webp",
+            "title": "Rain",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-rain.mp4"
+        },
+        {
+            "id": "live_water",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-water.webp",
+            "title": "Water",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-water.mp4"
+        },
+        {
+            "id": "live_snow",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-snow.webp",
+            "title": "Snow",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-snow.mp4"
+        },
+        {
+            "id": "live_starry",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-starry.webp",
+            "title": "Starry Night",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-starry.mp4"
+        },
+        {
+            "id": "live_night",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-night.webp",
+            "title": "Night",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-night.mp4"
+        },
+        {
+            "id": "live_xmas_tree",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-xmas-tree.webp",
+            "title": "Christmas Tree",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-xmas-tree.mp4"
+        },
+        {
+            "id": "live_xmas_lights",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-xmas-lights.webp",
+            "title": "Christmas Lights",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-xmas-lights.mp4"
+        },
+        {
+            "id": "live_xmas_aurora",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-xmas-aurora.webp",
+            "title": "Aurora Cabin",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-xmas-aurora.mp4"
+        },
+        {
+            "id": "live_sakura",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-sakura.webp",
+            "title": "Sakura Stream",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-sakura.mp4"
+        },
+        {
+            "id": "live_fireflies",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-fireflies.webp",
+            "title": "Fireflies",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-fireflies.mp4"
+        },
+        {
+            "id": "live_underwater",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-underwater.webp",
+            "title": "Underwater",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-underwater.mp4"
+        },
+        {
+            "id": "live_autumn",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-autumn.webp",
+            "title": "Autumn Stream",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-autumn.mp4"
+        },
+        {
+            "id": "live_moonlake",
+            "thumb": "https://kirikiri868686-web.github.io/wallpapers/live/thumb/live-moonlake.webp",
+            "title": "Moonlit Lake",
+            "video": "https://kirikiri868686-web.github.io/wallpapers/live/live-moonlake.mp4"
+        }
+    ],
+    "version": 1
 }
